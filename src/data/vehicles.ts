@@ -246,7 +246,7 @@ const allVehicles: Vehicle[] = [
     brand: "Suzuki",
     model: "Grand Vitara 2.0 4x4 Aut.",
     year: "2012",
-    price: "R$ 61.900,00",
+    price: "R$ 59.900,00",
     transmission: "Automático",
     engine: "2.0",
     color: "Cinza",
