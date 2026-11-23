@@ -22,7 +22,7 @@ const Contato = () => {
       name: "Igor Freitas",
       role: "Consultor de Vendas",
       image: igorImg,
-      whatsapp: "https://wa.me/5585999885601?text=" + encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações."),
+      whatsapp: "https://wa.me/5585998308911?text=" + encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações."),
       phone: "(85) 99988-5601",
     },
   ];

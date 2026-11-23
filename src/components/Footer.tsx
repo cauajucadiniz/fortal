@@ -7,7 +7,7 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
   
   const whatsappMateus = "https://wa.me/5585998308911?text=" + encodeURIComponent("Olá Mateus! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.");
-  const whatsappIgor = "https://wa.me/5585999885601?text=" + encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.");
+  const whatsappIgor = "https://wa.me/5585998308911?text=" + encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.");
   const instagram = "https://instagram.com/fortal_auto";
   const facebook = "https://www.facebook.com/share/1DG68yqVyP/?mibextid=wwXIfr";
   const mapsLink = "https://maps.app.goo.gl/XBA8jij4oeBYZDN79";

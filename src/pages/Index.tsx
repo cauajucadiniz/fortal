@@ -235,7 +235,7 @@ const Index = () => {
                   size="lg"
                   className="bg-whatsapp hover:bg-whatsapp-hover text-white font-semibold gap-2 h-14 px-8 text-base"
                 >
-                  <a href={`https://wa.me/5585999885601?text=${encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.")}`} target="_blank" rel="noopener noreferrer" onClick={trackLead}>
+                  <a href={`https://wa.me/5585998308911?text=${encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.")}`} target="_blank" rel="noopener noreferrer" onClick={trackLead}>
                     <MessageCircle className="w-5 h-5" />
                     Falar com Igor
                   </a>

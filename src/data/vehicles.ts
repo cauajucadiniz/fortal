@@ -73,7 +73,7 @@ const allVehicles: Vehicle[] = [
     engine: "2.8 Diesel",
     traction: "4x4",
     seats: "7 lugares",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 2.8 Diesel",
       "Tração 4x4",
@@ -106,7 +106,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Automático",
     engine: "2.0 Flex",
     color: "Branco",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 2.0 Flex",
       "Câmbio automático com paddle shift",
@@ -137,7 +137,7 @@ const allVehicles: Vehicle[] = [
     engine: "2.0 Diesel",
     traction: "4x4",
     color: "Branco",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Apenas 47.000 km rodados",
       "Motor 2.0 Diesel",
@@ -169,7 +169,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Automático",
     engine: "1.0 Turbo",
     color: "Cinza",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 1.0 Turbo",
       "Câmbio automático",
@@ -223,7 +223,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Manual",
     engine: "1.0 Flex",
     color: "Preto",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 1.0 Flex (referência em economia)",
       "Câmbio manual",
@@ -251,7 +251,7 @@ const allVehicles: Vehicle[] = [
     engine: "2.0",
     color: "Cinza",
     traction: "4x4",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Tração 4x4",
       "Completa",
@@ -314,7 +314,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Manual (6 Marchas)",
     engine: "1.0",
     color: "Prata",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Som USB",
@@ -341,7 +341,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Manual",
     engine: "1.0",
     color: "Branco",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Comfort",
       "99.000 km rodados",
@@ -369,7 +369,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Automático",
     engine: "2.0 Diesel",
     traction: "4x4",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Tração 4x4",
       "Revisões na concessionária",
@@ -452,7 +452,7 @@ const allVehicles: Vehicle[] = [
     km: "69.000",
     transmission: "Automático CVT",
     engine: "1.8 Híbrido",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 1.8 Hybrid",
       "69.000 km rodados",
@@ -765,7 +765,7 @@ const allVehicles: Vehicle[] = [
     km: "96.000",
     transmission: "Manual",
     engine: "1.8 Flex",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "05 Lugares",
       "04 Pneus novos",
@@ -816,7 +816,7 @@ const allVehicles: Vehicle[] = [
     km: "108.000",
     transmission: "Automático",
     engine: "1.5 Flex",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Bancos de couro",
       "Câmera de ré",
@@ -948,7 +948,7 @@ const allVehicles: Vehicle[] = [
     km: "85.000",
     transmission: "Manual",
     engine: "1.6",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Pneus novos",
       "Completo",
@@ -971,7 +971,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Automático",
     engine: "2.0 Turbo",
     traction: "Traseira",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Laudo Cautelar 100% aprovado",
       "184 CV",
@@ -1188,7 +1188,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 79.900,00",
     transmission: "Automático",
     engine: "2.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Revisado",
       "Manual do proprietário",
@@ -1296,7 +1296,7 @@ const allVehicles: Vehicle[] = [
     km: "17.000",
     transmission: "Manual",
     engine: "1.0 Flex",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 1.0 Flex - referência em economia",
       "Apenas 17 mil km",
@@ -1322,7 +1322,7 @@ const allVehicles: Vehicle[] = [
     km: "70.000",
     transmission: "Manual",
     engine: "1.0 Flex",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Motor 1.0 Flex - referência em economia",
       "Apenas 70 mil km",
@@ -1459,7 +1459,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 66.900,00",
     transmission: "Manual",
     engine: "1.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: ["Revisado", "Manual e chave reserva", "Garantia 03 meses"],
   },
   {
@@ -1501,7 +1501,7 @@ const allVehicles: Vehicle[] = [
     km: "88.000",
     transmission: "Automático",
     engine: "2.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Revisado por completo",
       "Pneus novos Dunlop",
@@ -1522,7 +1522,7 @@ const allVehicles: Vehicle[] = [
     km: "128.000",
     transmission: "Manual",
     engine: "1.4",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Único dono",
       "Revisão em dia",
@@ -1562,7 +1562,7 @@ const allVehicles: Vehicle[] = [
     km: "52.000",
     transmission: "Manual",
     engine: "1.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Garantia 90 dias",
@@ -1602,7 +1602,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 86.900,00",
     km: "92.000",
     transmission: "Automático",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Multimídia",
@@ -1626,7 +1626,7 @@ const allVehicles: Vehicle[] = [
     km: "150.000",
     transmission: "Automático",
     engine: "2.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Bancos de couro",
       "Ar condicionado digital",
@@ -1675,7 +1675,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 112.990,00",
     transmission: "Automático",
     engine: "2.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Multimídia",
@@ -1698,7 +1698,7 @@ const allVehicles: Vehicle[] = [
     km: "106.000",
     transmission: "Manual",
     engine: "1.6",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Multimídia com câmera de ré",
@@ -1721,7 +1721,7 @@ const allVehicles: Vehicle[] = [
     transmission: "Automático",
     engine: "2.0 Flex",
     traction: "4x4",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Tração 4x4",
       "2° Dono",
@@ -1742,7 +1742,7 @@ const allVehicles: Vehicle[] = [
     km: "56.000",
     transmission: "Manual",
     color: "Branco Pérola",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Único dono",
       "Manual e chave reserva",
@@ -1763,7 +1763,7 @@ const allVehicles: Vehicle[] = [
     km: "136.000",
     transmission: "Manual",
     engine: "1.4",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Completo",
       "Aros de liga leve",
@@ -1811,7 +1811,7 @@ const allVehicles: Vehicle[] = [
     km: "69.000",
     transmission: "Manual",
     engine: "1.3",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Único dono",
       "Completo",
@@ -1860,7 +1860,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 104.900,00",
     km: "55.000",
     transmission: "Automático",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Bancos em couro",
       "Multimídia de 10 polegadas",
@@ -1883,7 +1883,7 @@ const allVehicles: Vehicle[] = [
     km: "86.000",
     transmission: "Automático",
     engine: "2.0",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Apenas 86.000 km rodados",
       "Revisões na concessionária",
@@ -1937,7 +1937,7 @@ const allVehicles: Vehicle[] = [
     km: "110.000",
     transmission: "Automático",
     engine: "1.0 Turbo TSI 200",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Acessórios do Highline",
       "Bancos de couro",
@@ -1980,7 +1980,7 @@ const allVehicles: Vehicle[] = [
     price: "R$ 75.990,00",
     km: "63.000",
     transmission: "Automático",
-    whatsapp: "5585997222043",
+    whatsapp: "5585998308911",
     highlights: [
       "Revisões na concessionária",
       "Manual do proprietário",
@@ -2000,7 +2000,7 @@ const allVehicles: Vehicle[] = [
     km: "65.000",
     transmission: "Automático",
     engine: "1.0 TSI",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Painel DFT",
       "Estepe original de fábrica",
@@ -2023,7 +2023,7 @@ const allVehicles: Vehicle[] = [
     km: "136.000",
     transmission: "Automático",
     traction: "4x4",
-    whatsapp: "5585999885601",
+    whatsapp: "5585998308911",
     highlights: [
       "Único dono",
       "05 Pneus zeros",

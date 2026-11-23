@@ -212,7 +212,7 @@ const Sobre = () => {
               </h3>
               <p className="text-muted-foreground mb-4">Consultor de Vendas</p>
               <a
-                href={`https://wa.me/5585999885601?text=${encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.")}`}
+                href={`https://wa.me/5585998308911?text=${encodeURIComponent("Olá Igor! Estou vindo pelo site da Fortal Auto e gostaria de mais informações.")}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={trackLead}
