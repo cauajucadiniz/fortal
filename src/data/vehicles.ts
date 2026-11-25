@@ -97,7 +97,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "hilux-sw4-srx-2018",
-    status: "sold",
+    status: "active",
     image: getVehicleImage("hilux-sw4-srx-2018-01.jpg"),
     brand: "Toyota",
     model: "Hilux SW4 SRX 2.8 Diesel 4x4",
@@ -108,7 +108,7 @@ const allVehicles: Vehicle[] = [
     engine: "2.8 Diesel",
     traction: "4x4",
     seats: "7 lugares",
-    whatsapp: "5585998308911",
+    whatsapp: "5585999885601",
     highlights: [
       "Motor 2.8 Diesel",
       "Tração 4x4",
