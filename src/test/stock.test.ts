@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { vehicles, soldVehicles } from "@/data/vehicles";
+import { vehicles, soldVehicles, getVehicleGallery } from "@/data/vehicles";
 import { applyFilters, getBodyStyle } from "@/lib/vehicleFilters";
 
 describe("Vehicle Stock Management", () => {
@@ -22,6 +22,8 @@ describe("Vehicle Stock Management", () => {
       "compass-longitude-2020",
       "onix-joy-2020",
       "spin-lt-18-2013",
+      "spin-activ-2020",
+      "bmw-320i-gp-sport-2022",
     ];
 
     for (const id of retiredIds) {
@@ -30,14 +32,30 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Gol Trendline 2017 black, Spin Activ 2020, and HB20 Comfort 2016 active", () => {
+  it("should have Kicks SV 2019, T-Cross Highline 2021, Grand Vitara 2016, Grand Vitara 2012, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("kicks-sv-2019");
+    expect(activeIds).toContain("t-cross-highline-2021");
+    expect(activeIds).toContain("grand-vitara-2016");
+    expect(activeIds).toContain("grand-vitara-2012");
+    expect(activeIds).toContain("onix-joy-2020-branco");
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
-    expect(activeIds).toContain("spin-activ-2020");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
+    expect(kicks?.price).toBe("R$ 81.900,00");
+    expect(getVehicleGallery(kicks!).length).toBe(7);
+
+    const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
+    expect(tcross?.price).toBe("R$ 100.900,00");
+    expect(getVehicleGallery(tcross!).length).toBe(9);
+
+    const vitara2016 = vehicles.find((v) => v.id === "grand-vitara-2016");
+    expect(vitara2016?.price).toBe("R$ 79.900,00");
+    expect(getVehicleGallery(vitara2016!).length).toBe(5);
 
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
     expect(golBlack?.year).toBe("2017");
@@ -45,11 +63,13 @@ describe("Vehicle Stock Management", () => {
   });
 
   it("should categorize active vehicles properly", () => {
-    const spin = vehicles.find((v) => v.id === "spin-activ-2020");
+    const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
+    const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
-    expect(getBodyStyle(spin!)).toBe("Utilitário");
+    expect(getBodyStyle(kicks!)).toBe("SUV");
+    expect(getBodyStyle(tcross!)).toBe("SUV");
     expect(getBodyStyle(hb20!)).toBe("Hatch");
     expect(getBodyStyle(golBlack!)).toBe("Hatch");
   });
@@ -70,10 +90,14 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("kicks-sv-2019");
+    expect(ids).toContain("t-cross-highline-2021");
+    expect(ids).toContain("grand-vitara-2016");
+    expect(ids).toContain("grand-vitara-2012");
+    expect(ids).toContain("onix-joy-2020-branco");
     expect(ids).toContain("gol-trendline-2017-black");
-    expect(ids).toContain("spin-activ-2020");
     expect(ids).toContain("hb20-comfort-2016");
-    expect(ids).not.toContain("spin-lt-18-2013");
+    expect(ids).not.toContain("bmw-320i-gp-sport-2022");
     expect(ids).not.toContain("onix-joy-2020");
   });
 });
