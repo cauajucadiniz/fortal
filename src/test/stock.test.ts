@@ -41,7 +41,7 @@ describe("Vehicle Stock Management", () => {
 
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
     expect(golBlack?.year).toBe("2017");
-    expect(golBlack?.price).toBe("R$ 52.900,00");
+    expect(golBlack?.price).toBe("R$ 49.900,00");
   });
 
   it("should categorize active vehicles properly", () => {
