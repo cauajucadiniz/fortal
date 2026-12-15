@@ -24,6 +24,7 @@ describe("Vehicle Stock Management", () => {
       "spin-lt-18-2013",
       "spin-activ-2020",
       "bmw-320i-gp-sport-2022",
+      "grand-vitara-2012",
     ];
 
     for (const id of retiredIds) {
@@ -32,18 +33,30 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Kicks SV 2019, T-Cross Highline 2021, Grand Vitara 2016, Grand Vitara 2012, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Kicks Advance 2022, Kicks SV 2019, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("kicks-advance-2022");
     expect(activeIds).toContain("kicks-sv-2019");
     expect(activeIds).toContain("t-cross-highline-2021");
     expect(activeIds).toContain("grand-vitara-2016");
-    expect(activeIds).toContain("grand-vitara-2012");
+    expect(activeIds).toContain("mitsubishi-asx-2016");
     expect(activeIds).toContain("onix-joy-2020-branco");
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
+    expect(kicksAdvance?.price).toBe("R$ 89.900,00");
+    expect(kicksAdvance?.year).toBe("2022");
+    expect(kicksAdvance?.km).toBe("70.000");
+    expect(kicksAdvance?.color).toBe("Vermelho");
+    expect(kicksAdvance?.whatsapp).toBe("5585998308911");
+    expect(getVehicleGallery(kicksAdvance!).length).toBe(6);
+
+    const asx2016 = vehicles.find((v) => v.id === "mitsubishi-asx-2016");
+    expect(asx2016?.price).toBe("R$ 77.900,00");
 
     const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
     expect(kicks?.price).toBe("R$ 81.900,00");
@@ -63,11 +76,13 @@ describe("Vehicle Stock Management", () => {
   });
 
   it("should categorize active vehicles properly", () => {
+    const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
     const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
     const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
+    expect(getBodyStyle(kicksAdvance!)).toBe("SUV");
     expect(getBodyStyle(kicks!)).toBe("SUV");
     expect(getBodyStyle(tcross!)).toBe("SUV");
     expect(getBodyStyle(hb20!)).toBe("Hatch");
@@ -90,13 +105,15 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("kicks-advance-2022");
     expect(ids).toContain("kicks-sv-2019");
     expect(ids).toContain("t-cross-highline-2021");
     expect(ids).toContain("grand-vitara-2016");
-    expect(ids).toContain("grand-vitara-2012");
+    expect(ids).toContain("mitsubishi-asx-2016");
     expect(ids).toContain("onix-joy-2020-branco");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("grand-vitara-2012");
     expect(ids).not.toContain("bmw-320i-gp-sport-2022");
     expect(ids).not.toContain("onix-joy-2020");
   });
