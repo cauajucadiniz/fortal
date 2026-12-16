@@ -25,6 +25,7 @@ describe("Vehicle Stock Management", () => {
       "spin-activ-2020",
       "bmw-320i-gp-sport-2022",
       "grand-vitara-2012",
+      "hilux-sw4-srx-2018",
     ];
 
     for (const id of retiredIds) {
@@ -114,6 +115,7 @@ describe("Vehicle Stock Management", () => {
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
     expect(ids).not.toContain("grand-vitara-2012");
+    expect(ids).not.toContain("hilux-sw4-srx-2018");
     expect(ids).not.toContain("bmw-320i-gp-sport-2022");
     expect(ids).not.toContain("onix-joy-2020");
   });

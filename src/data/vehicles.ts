@@ -209,7 +209,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "hilux-sw4-srx-2018",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("hilux-sw4-srx-2018-01.jpg"),
     brand: "Toyota",
     model: "Hilux SW4 SRX 2.8 Diesel 4x4",
