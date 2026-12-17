@@ -36,10 +36,11 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Kwid Zen 2026, Versa SV 2019, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Honda HR-V 2016, Kwid Zen 2026, Versa SV 2019, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("honda-hr-v-2016");
     expect(activeIds).toContain("kwid-zen-2026");
     expect(activeIds).toContain("versa-sv-2019");
     expect(activeIds).toContain("fox-highline-2016");
@@ -52,6 +53,18 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const hrv2016 = vehicles.find((v) => v.id === "honda-hr-v-2016");
+    expect(hrv2016?.brand).toBe("Honda");
+    expect(hrv2016?.model).toBe("HR-V LX 1.8 Flex Aut.");
+    expect(hrv2016?.price).toBe("R$ 83.900,00");
+    expect(hrv2016?.year).toBe("2016");
+    expect(hrv2016?.km).toBe("95.000");
+    expect(hrv2016?.transmission).toBe("Automático");
+    expect(hrv2016?.engine).toBe("1.8 Flex");
+    expect(hrv2016?.color).toBe("Vinho");
+    expect(hrv2016?.whatsapp).toBe("5585998308911");
+    expect(getVehicleGallery(hrv2016!).length).toBe(6);
 
     const kwid2026 = vehicles.find((v) => v.id === "kwid-zen-2026");
     expect(kwid2026?.brand).toBe("Renault");
@@ -151,6 +164,7 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("honda-hr-v-2016");
     expect(ids).toContain("kwid-zen-2026");
     expect(ids).toContain("versa-sv-2019");
     expect(ids).toContain("fox-highline-2016");
