@@ -792,7 +792,7 @@ const allVehicles: Vehicle[] = [
     brand: "Toyota",
     model: "Corolla Altis Hybrid 1.8",
     year: "2020",
-    price: "R$ 129.900,00",
+    price: "R$ 121.900,00",
     km: "69.000",
     transmission: "Automático CVT",
     engine: "1.8 Híbrido",

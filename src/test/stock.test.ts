@@ -103,6 +103,9 @@ describe("Vehicle Stock Management", () => {
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
     expect(golBlack?.year).toBe("2017");
     expect(golBlack?.price).toBe("R$ 49.900,00");
+
+    const corollaHybrid = vehicles.find((v) => v.id === "corolla-hybrid-2020");
+    expect(corollaHybrid?.price).toBe("R$ 121.900,00");
   });
 
   it("should categorize active vehicles properly", () => {
