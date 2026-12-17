@@ -61,6 +61,32 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "kwid-zen-2026",
+    status: "active",
+    image: getVehicleImage("kwid-zen-2026-01.jpg"),
+    brand: "Renault",
+    model: "Kwid Zen 1.0",
+    year: "2026",
+    price: "R$ 59.990,00",
+    km: "30.000",
+    transmission: "Manual",
+    engine: "1.0",
+    color: "Prata",
+    whatsapp: "5585999885601",
+    highlights: [
+      "Único dono",
+      "Apenas 30.000 km",
+      "Completo",
+      "Revisado",
+      "Manual e chave reserva",
+      "Garantia de 90 dias",
+      "Avalio carro ou moto de entrada",
+      "Aceito financiamento",
+      "Aceito carta de crédito (consórcio)",
+      "Cartão de crédito em até 18x",
+    ],
+  },
+  {
     id: "versa-sv-2019",
     status: "active",
     image: getVehicleImage("versa-sv-2019-01.jpg"),

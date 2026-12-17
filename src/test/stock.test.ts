@@ -36,10 +36,11 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Versa SV 2019, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Kwid Zen 2026, Versa SV 2019, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("kwid-zen-2026");
     expect(activeIds).toContain("versa-sv-2019");
     expect(activeIds).toContain("fox-highline-2016");
     expect(activeIds).toContain("grand-vitara-2014");
@@ -51,6 +52,18 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const kwid2026 = vehicles.find((v) => v.id === "kwid-zen-2026");
+    expect(kwid2026?.brand).toBe("Renault");
+    expect(kwid2026?.model).toBe("Kwid Zen 1.0");
+    expect(kwid2026?.price).toBe("R$ 59.990,00");
+    expect(kwid2026?.year).toBe("2026");
+    expect(kwid2026?.km).toBe("30.000");
+    expect(kwid2026?.transmission).toBe("Manual");
+    expect(kwid2026?.engine).toBe("1.0");
+    expect(kwid2026?.color).toBe("Prata");
+    expect(kwid2026?.whatsapp).toBe("5585999885601");
+    expect(getVehicleGallery(kwid2026!).length).toBe(8);
 
     const versa2019 = vehicles.find((v) => v.id === "versa-sv-2019");
     expect(versa2019?.price).toBe("R$ 66.900,00");
@@ -138,6 +151,7 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("kwid-zen-2026");
     expect(ids).toContain("versa-sv-2019");
     expect(ids).toContain("fox-highline-2016");
     expect(ids).toContain("grand-vitara-2014");
