@@ -61,6 +61,35 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "grand-vitara-2014",
+    status: "active",
+    image: getVehicleImage("grand-vitara-2014-01.jpg"),
+    brand: "Suzuki",
+    model: "Grand Vitara 2.0 4x4 Aut.",
+    year: "2014",
+    price: "R$ 69.900,00",
+    transmission: "Automático",
+    engine: "2.0",
+    traction: "4x4",
+    color: "Branco",
+    whatsapp: "5585999885601",
+    highlights: [
+      "Modelo top de linha",
+      "Motor 2.0",
+      "Automático",
+      "Teto solar",
+      "Bancos em couro",
+      "Aros de liga leve",
+      "Tração 4x4",
+      "Faróis de milha",
+      "Volante multifuncional",
+      "Computador de bordo",
+      "Piloto automático",
+      "Revisada",
+      "Garantia 90 dias",
+    ],
+  },
+  {
     id: "kicks-advance-2022",
     status: "active",
     image: getVehicleImage("kicks-advance-2022-01.jpg"),
@@ -91,7 +120,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "kicks-sv-2019",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("kicks-sv-2019-01.jpg"),
     brand: "Nissan",
     model: "Kicks SV 1.6",
@@ -535,7 +564,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "hb20-comfort-2015-vermelho",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("hb20-comfort-2015-vermelho-01.jpg"),
     brand: "Hyundai",
     model: "HB20 Comfort 1.0",

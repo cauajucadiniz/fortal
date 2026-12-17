@@ -26,6 +26,8 @@ describe("Vehicle Stock Management", () => {
       "bmw-320i-gp-sport-2022",
       "grand-vitara-2012",
       "hilux-sw4-srx-2018",
+      "kicks-sv-2019",
+      "hb20-comfort-2015-vermelho",
     ];
 
     for (const id of retiredIds) {
@@ -34,12 +36,12 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Kicks Advance 2022, Kicks SV 2019, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("grand-vitara-2014");
     expect(activeIds).toContain("kicks-advance-2022");
-    expect(activeIds).toContain("kicks-sv-2019");
     expect(activeIds).toContain("t-cross-highline-2021");
     expect(activeIds).toContain("grand-vitara-2016");
     expect(activeIds).toContain("mitsubishi-asx-2016");
@@ -47,6 +49,15 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const vitara2014 = vehicles.find((v) => v.id === "grand-vitara-2014");
+    expect(vitara2014?.price).toBe("R$ 69.900,00");
+    expect(vitara2014?.year).toBe("2014");
+    expect(vitara2014?.km).toBeUndefined();
+    expect(vitara2014?.color).toBe("Branco");
+    expect(vitara2014?.traction).toBe("4x4");
+    expect(vitara2014?.whatsapp).toBe("5585999885601");
+    expect(getVehicleGallery(vitara2014!).length).toBe(5);
 
     const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
     expect(kicksAdvance?.price).toBe("R$ 89.900,00");
@@ -58,10 +69,6 @@ describe("Vehicle Stock Management", () => {
 
     const asx2016 = vehicles.find((v) => v.id === "mitsubishi-asx-2016");
     expect(asx2016?.price).toBe("R$ 77.900,00");
-
-    const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
-    expect(kicks?.price).toBe("R$ 81.900,00");
-    expect(getVehicleGallery(kicks!).length).toBe(7);
 
     const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     expect(tcross?.price).toBe("R$ 100.900,00");
@@ -78,13 +85,11 @@ describe("Vehicle Stock Management", () => {
 
   it("should categorize active vehicles properly", () => {
     const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
-    const kicks = vehicles.find((v) => v.id === "kicks-sv-2019");
     const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
     expect(getBodyStyle(kicksAdvance!)).toBe("SUV");
-    expect(getBodyStyle(kicks!)).toBe("SUV");
     expect(getBodyStyle(tcross!)).toBe("SUV");
     expect(getBodyStyle(hb20!)).toBe("Hatch");
     expect(getBodyStyle(golBlack!)).toBe("Hatch");
@@ -106,14 +111,16 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("grand-vitara-2014");
     expect(ids).toContain("kicks-advance-2022");
-    expect(ids).toContain("kicks-sv-2019");
     expect(ids).toContain("t-cross-highline-2021");
     expect(ids).toContain("grand-vitara-2016");
     expect(ids).toContain("mitsubishi-asx-2016");
     expect(ids).toContain("onix-joy-2020-branco");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("kicks-sv-2019");
+    expect(ids).not.toContain("hb20-comfort-2015-vermelho");
     expect(ids).not.toContain("grand-vitara-2012");
     expect(ids).not.toContain("hilux-sw4-srx-2018");
     expect(ids).not.toContain("bmw-320i-gp-sport-2022");
