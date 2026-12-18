@@ -29,6 +29,7 @@ describe("Vehicle Stock Management", () => {
       "kicks-sv-2019",
       "hb20-comfort-2015-vermelho",
       "versa-sv-2019",
+      "onix-joy-2020-branco",
     ];
 
     for (const id of retiredIds) {
@@ -37,7 +38,7 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Saveiro Cross 2023, Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Saveiro Cross 2023, Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
@@ -50,7 +51,6 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("t-cross-highline-2021");
     expect(activeIds).toContain("grand-vitara-2016");
     expect(activeIds).toContain("mitsubishi-asx-2016");
-    expect(activeIds).toContain("onix-joy-2020-branco");
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
@@ -132,6 +132,11 @@ describe("Vehicle Stock Management", () => {
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
     expect(golBlack?.year).toBe("2017");
     expect(golBlack?.price).toBe("R$ 49.900,00");
+    expect(fox2016?.whatsapp).toBe(golBlack?.whatsapp);
+    expect(hrv2016?.whatsapp).toBe(golBlack?.whatsapp);
+
+    const hb20Comfort = vehicles.find((v) => v.id === "hb20-comfort-2016");
+    expect(hb20Comfort?.price).toBe("R$ 48.900,00");
 
     const corollaHybrid = vehicles.find((v) => v.id === "corolla-hybrid-2020");
     expect(corollaHybrid?.price).toBe("R$ 121.900,00");
@@ -178,9 +183,9 @@ describe("Vehicle Stock Management", () => {
     expect(ids).toContain("t-cross-highline-2021");
     expect(ids).toContain("grand-vitara-2016");
     expect(ids).toContain("mitsubishi-asx-2016");
-    expect(ids).toContain("onix-joy-2020-branco");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("onix-joy-2020-branco");
     expect(ids).not.toContain("versa-sv-2019");
     expect(ids).not.toContain("kicks-sv-2019");
     expect(ids).not.toContain("hb20-comfort-2015-vermelho");

@@ -527,7 +527,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "onix-joy-2020-branco",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("onix-joy-2020-branco-01.jpg"),
     brand: "Chevrolet",
     model: "Onix Joy 1.0",
@@ -758,7 +758,7 @@ const allVehicles: Vehicle[] = [
     brand: "Hyundai",
     model: "HB20 Comfort 1.0",
     year: "2016",
-    price: "R$ 51.900,00",
+    price: "R$ 48.900,00",
     km: "99.000",
     transmission: "Manual",
     engine: "1.0",
