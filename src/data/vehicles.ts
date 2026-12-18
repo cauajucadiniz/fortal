@@ -61,6 +61,30 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "saveiro-cross-2023",
+    status: "active",
+    image: getVehicleImage("saveiro-cross-2023-01.jpg"),
+    brand: "Volkswagen",
+    model: "Saveiro Cross 1.6 Cabine Dupla",
+    year: "2023",
+    price: "R$ 94.900,00",
+    km: "60.000",
+    transmission: "Manual",
+    engine: "1.6",
+    color: "Branco",
+    whatsapp: "5585998308911",
+    highlights: [
+      "Cabine dupla",
+      "Motor 1.6",
+      "60.000 km",
+      "Revisões em dia",
+      "Manual de revisão e chave reserva",
+      "Garantia 3 meses",
+      "Avalio carro ou moto de entrada",
+      "Aceito financiamento",
+    ],
+  },
+  {
     id: "honda-hr-v-2016",
     status: "active",
     image: getVehicleImage("honda-hr-v-2016-01.jpg"),

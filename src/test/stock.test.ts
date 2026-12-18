@@ -37,10 +37,11 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Saveiro Cross 2023, Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("saveiro-cross-2023");
     expect(activeIds).toContain("honda-hr-v-2016");
     expect(activeIds).toContain("kwid-zen-2026");
     expect(activeIds).toContain("fox-highline-2016");
@@ -53,6 +54,18 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const saveiro2023 = vehicles.find((v) => v.id === "saveiro-cross-2023");
+    expect(saveiro2023?.brand).toBe("Volkswagen");
+    expect(saveiro2023?.model).toBe("Saveiro Cross 1.6 Cabine Dupla");
+    expect(saveiro2023?.price).toBe("R$ 94.900,00");
+    expect(saveiro2023?.year).toBe("2023");
+    expect(saveiro2023?.km).toBe("60.000");
+    expect(saveiro2023?.transmission).toBe("Manual");
+    expect(saveiro2023?.engine).toBe("1.6");
+    expect(saveiro2023?.color).toBe("Branco");
+    expect(saveiro2023?.whatsapp).toBe("5585998308911");
+    expect(getVehicleGallery(saveiro2023!).length).toBe(8);
 
     const hrv2016 = vehicles.find((v) => v.id === "honda-hr-v-2016");
     expect(hrv2016?.brand).toBe("Honda");
@@ -125,12 +138,14 @@ describe("Vehicle Stock Management", () => {
   });
 
   it("should categorize active vehicles properly", () => {
+    const saveiro2023 = vehicles.find((v) => v.id === "saveiro-cross-2023");
     const corollaHybrid = vehicles.find((v) => v.id === "corolla-hybrid-2020");
     const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
     const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
+    expect(getBodyStyle(saveiro2023!)).toBe("Picape");
     expect(getBodyStyle(corollaHybrid!)).toBe("Sedã");
     expect(getBodyStyle(kicksAdvance!)).toBe("SUV");
     expect(getBodyStyle(tcross!)).toBe("SUV");
@@ -154,6 +169,7 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("saveiro-cross-2023");
     expect(ids).toContain("honda-hr-v-2016");
     expect(ids).toContain("kwid-zen-2026");
     expect(ids).toContain("fox-highline-2016");
