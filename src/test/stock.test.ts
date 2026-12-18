@@ -28,6 +28,7 @@ describe("Vehicle Stock Management", () => {
       "hilux-sw4-srx-2018",
       "kicks-sv-2019",
       "hb20-comfort-2015-vermelho",
+      "versa-sv-2019",
     ];
 
     for (const id of retiredIds) {
@@ -36,13 +37,12 @@ describe("Vehicle Stock Management", () => {
     }
   });
 
-  it("should have Honda HR-V 2016, Kwid Zen 2026, Versa SV 2019, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, Kicks Advance 2022, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Onix Joy Branco, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
     expect(activeIds).toContain("honda-hr-v-2016");
     expect(activeIds).toContain("kwid-zen-2026");
-    expect(activeIds).toContain("versa-sv-2019");
     expect(activeIds).toContain("fox-highline-2016");
     expect(activeIds).toContain("grand-vitara-2014");
     expect(activeIds).toContain("kicks-advance-2022");
@@ -77,16 +77,6 @@ describe("Vehicle Stock Management", () => {
     expect(kwid2026?.color).toBe("Prata");
     expect(kwid2026?.whatsapp).toBe("5585999885601");
     expect(getVehicleGallery(kwid2026!).length).toBe(8);
-
-    const versa2019 = vehicles.find((v) => v.id === "versa-sv-2019");
-    expect(versa2019?.price).toBe("R$ 66.900,00");
-    expect(versa2019?.year).toBe("2019");
-    expect(versa2019?.km).toBe("4.700");
-    expect(versa2019?.transmission).toBe("Manual");
-    expect(versa2019?.engine).toBe("1.6");
-    expect(versa2019?.color).toBe("Vermelho");
-    expect(versa2019?.whatsapp).toBe("5585998308911");
-    expect(getVehicleGallery(versa2019!).length).toBe(7);
 
     const fox2016 = vehicles.find((v) => v.id === "fox-highline-2016");
     expect(fox2016?.price).toBe("R$ 51.900,00");
@@ -135,13 +125,13 @@ describe("Vehicle Stock Management", () => {
   });
 
   it("should categorize active vehicles properly", () => {
-    const versa2019 = vehicles.find((v) => v.id === "versa-sv-2019");
+    const corollaHybrid = vehicles.find((v) => v.id === "corolla-hybrid-2020");
     const kicksAdvance = vehicles.find((v) => v.id === "kicks-advance-2022");
     const tcross = vehicles.find((v) => v.id === "t-cross-highline-2021");
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
-    expect(getBodyStyle(versa2019!)).toBe("Sedã");
+    expect(getBodyStyle(corollaHybrid!)).toBe("Sedã");
     expect(getBodyStyle(kicksAdvance!)).toBe("SUV");
     expect(getBodyStyle(tcross!)).toBe("SUV");
     expect(getBodyStyle(hb20!)).toBe("Hatch");
@@ -166,7 +156,6 @@ describe("Vehicle Stock Management", () => {
     const ids = filtered.map((v) => v.id);
     expect(ids).toContain("honda-hr-v-2016");
     expect(ids).toContain("kwid-zen-2026");
-    expect(ids).toContain("versa-sv-2019");
     expect(ids).toContain("fox-highline-2016");
     expect(ids).toContain("grand-vitara-2014");
     expect(ids).toContain("kicks-advance-2022");
@@ -176,6 +165,7 @@ describe("Vehicle Stock Management", () => {
     expect(ids).toContain("onix-joy-2020-branco");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("versa-sv-2019");
     expect(ids).not.toContain("kicks-sv-2019");
     expect(ids).not.toContain("hb20-comfort-2015-vermelho");
     expect(ids).not.toContain("grand-vitara-2012");

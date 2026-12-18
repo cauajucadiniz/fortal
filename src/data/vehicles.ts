@@ -116,7 +116,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "versa-sv-2019",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("versa-sv-2019-01.jpg"),
     brand: "Nissan",
     model: "Versa SV 1.6",
