@@ -35,6 +35,8 @@ export interface Vehicle {
   model: string;
   year: string;
   price: string;
+  oldPrice?: string;
+  description?: string;
   km?: string;
   transmission: string;
   engine?: string;
@@ -119,7 +121,9 @@ const allVehicles: Vehicle[] = [
     brand: "Renault",
     model: "Kwid Zen 1.0",
     year: "2026",
-    price: "R$ 59.990,00",
+    price: "R$ 48.999,99",
+    oldPrice: "R$ 59.900,00",
+    description: "Promoção de Natal válida até 24/12: de R$ 59.900 por R$ 48.999,99. Vale à vista, na troca, financiado ou no cartão.",
     km: "30.000",
     transmission: "Manual",
     engine: "1.0",
@@ -224,7 +228,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "kicks-advance-2022",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("kicks-advance-2022-01.jpg"),
     brand: "Nissan",
     model: "Kicks Advance 1.6 Aut.",
@@ -870,7 +874,9 @@ const allVehicles: Vehicle[] = [
     brand: "Toyota",
     model: "Corolla Altis Hybrid 1.8",
     year: "2020",
-    price: "R$ 121.900,00",
+    price: "R$ 120.999,99",
+    oldPrice: "R$ 129.900,00",
+    description: "Promoção de Natal válida até 24/12: de R$ 129.900,00 por R$ 120.999,99. Vale à vista, na troca, financiado ou no cartão.",
     km: "69.000",
     transmission: "Automático CVT",
     engine: "1.8 Híbrido",

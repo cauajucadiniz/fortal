@@ -12,6 +12,7 @@ interface VehicleCardDetailedProps {
   model: string;
   year: string;
   price: string;
+  oldPrice?: string;
   km?: string;
   transmission: string;
   engine?: string;
@@ -27,6 +28,7 @@ const VehicleCardDetailed = ({
   model,
   year,
   price,
+  oldPrice,
   km,
   transmission,
   engine,
@@ -89,9 +91,16 @@ const VehicleCardDetailed = ({
           )}
         </div>
 
-        <p className="font-heading font-bold text-2xl text-primary mb-4">
-          {price}
-        </p>
+        <div className="mb-4">
+          {oldPrice && (
+            <p className="text-sm text-muted-foreground line-through leading-tight mb-0.5">
+              De {oldPrice}
+            </p>
+          )}
+          <p className="font-heading font-bold text-2xl text-primary">
+            {price}
+          </p>
+        </div>
 
         <div className="space-y-1.5 mb-5">
           {(highlights || []).slice(0, 4).map((highlight, index) => (

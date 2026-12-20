@@ -149,7 +149,19 @@ const VeiculoDetalhe = () => {
             <div className="min-w-0">
               <span className="inline-block px-3 py-1 rounded-full bg-secondary text-xs font-semibold mb-3">{vehicle.brand}</span>
               <h1 className="font-heading font-bold text-2xl md:text-3xl text-foreground mb-2">{vehicle.model} {vehicle.year}</h1>
-              <p className="font-heading font-bold text-3xl md:text-4xl text-primary mb-6">{vehicle.price}</p>
+              <div className="mb-6">
+                {vehicle.oldPrice && (
+                  <p className="text-base md:text-lg text-muted-foreground line-through leading-tight mb-1">
+                    De {vehicle.oldPrice}
+                  </p>
+                )}
+                <p className="font-heading font-bold text-3xl md:text-4xl text-primary">{vehicle.price}</p>
+                {vehicle.description && (
+                  <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
+                    {vehicle.description}
+                  </p>
+                )}
+              </div>
 
               <div className="grid grid-cols-2 gap-3 mb-6">
                 {specs.map((s) => (
