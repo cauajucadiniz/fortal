@@ -70,7 +70,8 @@ describe("Vehicle Stock Management", () => {
     const hrv2016 = vehicles.find((v) => v.id === "honda-hr-v-2016");
     expect(hrv2016?.brand).toBe("Honda");
     expect(hrv2016?.model).toBe("HR-V LX 1.8 Flex Aut.");
-    expect(hrv2016?.price).toBe("R$ 83.900,00");
+    expect(hrv2016?.price).toBe("R$ 80.900,00");
+    expect(hrv2016?.oldPrice).toBeUndefined();
     expect(hrv2016?.year).toBe("2016");
     expect(hrv2016?.km).toBe("95.000");
     expect(hrv2016?.transmission).toBe("Automático");
