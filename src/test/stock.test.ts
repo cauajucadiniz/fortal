@@ -31,21 +31,24 @@ describe("Vehicle Stock Management", () => {
       "versa-sv-2019",
       "onix-joy-2020-branco",
       "kicks-advance-2022",
+      "kwid-zen-2026",
     ];
 
     for (const id of retiredIds) {
       expect(activeIds).not.toContain(id);
       expect(soldIds).toContain(id);
     }
+
+    const kwid2026 = soldVehicles.find((v) => v.id === "kwid-zen-2026");
+    expect(kwid2026?.description).toBeUndefined();
   });
 
-  it("should have Saveiro Cross 2023, Honda HR-V 2016, Kwid Zen 2026, Fox Highline 2016, Grand Vitara 2014, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Saveiro Cross 2023, Honda HR-V 2016, Fox Highline 2016, Grand Vitara 2014, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
     expect(activeIds).toContain("saveiro-cross-2023");
     expect(activeIds).toContain("honda-hr-v-2016");
-    expect(activeIds).toContain("kwid-zen-2026");
     expect(activeIds).toContain("fox-highline-2016");
     expect(activeIds).toContain("grand-vitara-2014");
     expect(activeIds).toContain("t-cross-highline-2021");
@@ -79,23 +82,6 @@ describe("Vehicle Stock Management", () => {
     expect(hrv2016?.color).toBe("Vinho");
     expect(hrv2016?.whatsapp).toBe("5585998308911");
     expect(getVehicleGallery(hrv2016!).length).toBe(6);
-
-    const kwid2026 = vehicles.find((v) => v.id === "kwid-zen-2026");
-    expect(kwid2026?.brand).toBe("Renault");
-    expect(kwid2026?.model).toBe("Kwid Zen 1.0");
-    expect(kwid2026?.price).toBe("R$ 48.999,99");
-    expect(kwid2026?.oldPrice).toBe("R$ 59.900,00");
-    expect(getPriceNumber(kwid2026!)).toBe(48999.99);
-    expect(kwid2026?.description).toBe(
-      "Promoção de Natal válida até 24/12: de R$ 59.900 por R$ 48.999,99. Vale à vista, na troca, financiado ou no cartão."
-    );
-    expect(kwid2026?.year).toBe("2026");
-    expect(kwid2026?.km).toBe("30.000");
-    expect(kwid2026?.transmission).toBe("Manual");
-    expect(kwid2026?.engine).toBe("1.0");
-    expect(kwid2026?.color).toBe("Prata");
-    expect(kwid2026?.whatsapp).toBe("5585999885601");
-    expect(getVehicleGallery(kwid2026!).length).toBe(8);
 
     const fox2016 = vehicles.find((v) => v.id === "fox-highline-2016");
     expect(fox2016?.price).toBe("R$ 51.900,00");
@@ -177,7 +163,6 @@ describe("Vehicle Stock Management", () => {
     const ids = filtered.map((v) => v.id);
     expect(ids).toContain("saveiro-cross-2023");
     expect(ids).toContain("honda-hr-v-2016");
-    expect(ids).toContain("kwid-zen-2026");
     expect(ids).toContain("fox-highline-2016");
     expect(ids).toContain("grand-vitara-2014");
     expect(ids).toContain("t-cross-highline-2021");
@@ -185,6 +170,7 @@ describe("Vehicle Stock Management", () => {
     expect(ids).toContain("mitsubishi-asx-2016");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("kwid-zen-2026");
     expect(ids).not.toContain("kicks-advance-2022");
     expect(ids).not.toContain("onix-joy-2020-branco");
     expect(ids).not.toContain("versa-sv-2019");
