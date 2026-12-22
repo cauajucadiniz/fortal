@@ -63,6 +63,33 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "fiat-mobi-trekking-2021",
+    status: "active",
+    image: getVehicleImage("fiat-mobi-trekking-2021-01.jpg"),
+    brand: "Fiat",
+    model: "Mobi Trekking 1.0",
+    year: "2021",
+    price: "R$ 49.900,00",
+    km: "70.000",
+    transmission: "Manual",
+    engine: "1.0",
+    color: "Branco",
+    whatsapp: "5585999885601",
+    highlights: [
+      "Único dono",
+      "Câmera de ré",
+      "Direção hidráulica",
+      "Som USB",
+      "4 pneus novos",
+      "70.000 km",
+      "Revisões em dia",
+      "Manual e chave reserva",
+      "Garantia 3 meses",
+      "Avalio carro ou moto de entrada",
+      "Aceito financiamento",
+    ],
+  },
+  {
     id: "saveiro-cross-2023",
     status: "active",
     image: getVehicleImage("saveiro-cross-2023-01.jpg"),
