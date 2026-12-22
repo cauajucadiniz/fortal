@@ -93,7 +93,7 @@ const allVehicles: Vehicle[] = [
     brand: "Honda",
     model: "HR-V LX 1.8 Flex Aut.",
     year: "2016",
-    price: "R$ 80.900,00",
+    price: "R$ 83.900,00",
     km: "95.000",
     transmission: "Automático",
     engine: "1.8 Flex",
