@@ -583,7 +583,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "onix-joy-black-2021",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("onix-joy-black-2021-01.jpg"),
     brand: "Chevrolet",
     model: "Onix Joy Black 1.0",

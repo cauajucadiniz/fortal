@@ -32,6 +32,7 @@ describe("Vehicle Stock Management", () => {
       "onix-joy-2020-branco",
       "kicks-advance-2022",
       "kwid-zen-2026",
+      "onix-joy-black-2021",
     ];
 
     for (const id of retiredIds) {
@@ -186,6 +187,7 @@ describe("Vehicle Stock Management", () => {
     expect(ids).toContain("mitsubishi-asx-2016");
     expect(ids).toContain("gol-trendline-2017-black");
     expect(ids).toContain("hb20-comfort-2016");
+    expect(ids).not.toContain("onix-joy-black-2021");
     expect(ids).not.toContain("kwid-zen-2026");
     expect(ids).not.toContain("kicks-advance-2022");
     expect(ids).not.toContain("onix-joy-2020-branco");
