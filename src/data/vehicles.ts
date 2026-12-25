@@ -63,6 +63,33 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "fiat-siena-el-2014",
+    status: "active",
+    image: getVehicleImage("fiat-siena-el-2014-01.jpg"),
+    brand: "Fiat",
+    model: "Siena EL 1.4",
+    year: "2014",
+    price: "R$ 42.900,00",
+    km: "102.000",
+    transmission: "Manual",
+    engine: "1.4",
+    color: "Branco",
+    whatsapp: "5585998308911",
+    highlights: [
+      "Motor 1.4",
+      "Câmbio manual",
+      "Direção hidráulica",
+      "Som USB",
+      "4 pneus novos",
+      "102.000 km",
+      "Revisões em dia",
+      "Manual e chave reserva",
+      "Garantia 3 meses",
+      "Avalio carro ou moto de entrada",
+      "Aceito financiamento",
+    ],
+  },
+  {
     id: "fiat-mobi-trekking-2021",
     status: "active",
     image: getVehicleImage("fiat-mobi-trekking-2021-01.jpg"),

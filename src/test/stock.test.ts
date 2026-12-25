@@ -44,10 +44,11 @@ describe("Vehicle Stock Management", () => {
     expect(kwid2026?.description).toBeUndefined();
   });
 
-  it("should have Fiat Mobi Trekking 2021, Saveiro Cross 2023, Honda HR-V 2016, Fox Highline 2016, Grand Vitara 2014, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Gol 2017 black, and HB20 Comfort 2016 active", () => {
+  it("should have Fiat Siena EL 2014, Fiat Mobi Trekking 2021, Saveiro Cross 2023, Honda HR-V 2016, Fox Highline 2016, Grand Vitara 2014, T-Cross Highline 2021, Grand Vitara 2016, ASX 2016, Gol 2017 black, and HB20 Comfort 2016 active", () => {
     const activeIds = vehicles.map((v) => v.id);
     const soldIds = soldVehicles.map((v) => v.id);
 
+    expect(activeIds).toContain("fiat-siena-el-2014");
     expect(activeIds).toContain("fiat-mobi-trekking-2021");
     expect(activeIds).toContain("saveiro-cross-2023");
     expect(activeIds).toContain("honda-hr-v-2016");
@@ -59,6 +60,18 @@ describe("Vehicle Stock Management", () => {
     expect(activeIds).toContain("gol-trendline-2017-black");
     expect(soldIds).not.toContain("gol-trendline-2017-black");
     expect(activeIds).toContain("hb20-comfort-2016");
+
+    const siena2014 = vehicles.find((v) => v.id === "fiat-siena-el-2014");
+    expect(siena2014?.brand).toBe("Fiat");
+    expect(siena2014?.model).toBe("Siena EL 1.4");
+    expect(siena2014?.price).toBe("R$ 42.900,00");
+    expect(siena2014?.year).toBe("2014");
+    expect(siena2014?.km).toBe("102.000");
+    expect(siena2014?.transmission).toBe("Manual");
+    expect(siena2014?.engine).toBe("1.4");
+    expect(siena2014?.color).toBe("Branco");
+    expect(siena2014?.whatsapp).toBe("5585998308911");
+    expect(getVehicleGallery(siena2014!).length).toBe(8);
 
     const mobi2021 = vehicles.find((v) => v.id === "fiat-mobi-trekking-2021");
     expect(mobi2021?.brand).toBe("Fiat");
@@ -146,6 +159,7 @@ describe("Vehicle Stock Management", () => {
   });
 
   it("should categorize active vehicles properly", () => {
+    const siena2014 = vehicles.find((v) => v.id === "fiat-siena-el-2014");
     const mobi2021 = vehicles.find((v) => v.id === "fiat-mobi-trekking-2021");
     const saveiro2023 = vehicles.find((v) => v.id === "saveiro-cross-2023");
     const corollaHybrid = vehicles.find((v) => v.id === "corolla-hybrid-2020");
@@ -153,6 +167,7 @@ describe("Vehicle Stock Management", () => {
     const hb20 = vehicles.find((v) => v.id === "hb20-comfort-2016");
     const golBlack = vehicles.find((v) => v.id === "gol-trendline-2017-black");
 
+    expect(getBodyStyle(siena2014!)).toBe("Sedã");
     expect(getBodyStyle(mobi2021!)).toBe("Hatch");
     expect(getBodyStyle(saveiro2023!)).toBe("Picape");
     expect(getBodyStyle(corollaHybrid!)).toBe("Sedã");
@@ -177,6 +192,7 @@ describe("Vehicle Stock Management", () => {
 
     const filtered = applyFilters(vehicles, initialFilters);
     const ids = filtered.map((v) => v.id);
+    expect(ids).toContain("fiat-siena-el-2014");
     expect(ids).toContain("fiat-mobi-trekking-2021");
     expect(ids).toContain("saveiro-cross-2023");
     expect(ids).toContain("honda-hr-v-2016");
