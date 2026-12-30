@@ -63,6 +63,34 @@ export const getVehicleGallery = (v: Vehicle): string[] => {
 
 const allVehicles: Vehicle[] = [
   {
+    id: "chevrolet-tracker-premier-2018",
+    status: "active",
+    image: getVehicleImage("chevrolet-tracker-premier-2018-01.jpg"),
+    brand: "Chevrolet",
+    model: "Tracker Premier 1.4 Turbo",
+    year: "2018",
+    price: "R$ 80.900,00",
+    km: "123.000",
+    transmission: "Automático",
+    engine: "1.4 Turbo Flex",
+    color: "Branco",
+    whatsapp: "5585998308911",
+    highlights: [
+      "Único dono",
+      "Motor 1.4 turbo flex",
+      "Teto solar",
+      "Bancos de couro",
+      "Câmbio automático",
+      "Kit multimídia de fábrica",
+      "123.000 km",
+      "Revisões em dia",
+      "Manual e chave reserva",
+      "Garantia 3 meses",
+      "Avalio carro ou moto de entrada",
+      "Aceito financiamento",
+    ],
+  },
+  {
     id: "fiat-siena-el-2014",
     status: "active",
     image: getVehicleImage("fiat-siena-el-2014-01.jpg"),
@@ -780,7 +808,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "strada-adventure-2015-verde",
-    status: "sold",
+    status: "active",
     image: getVehicleImage("strada-adventure-2015-verde-01.jpg"),
     brand: "Fiat",
     model: "Strada CD Adventure 1.8",
