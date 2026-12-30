@@ -368,7 +368,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "grand-vitara-2016",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("grand-vitara-2016-01.jpg"),
     brand: "Suzuki",
     model: "Grand Vitara 2.0 4x4 Aut.",
@@ -393,7 +393,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "compass-limited-2018",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("compass-limited-2018-01.jpg"),
     brand: "Jeep",
     model: "Compass Limited 2.0 Diesel 4x4",
@@ -636,7 +636,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "hb20-vision-2021",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("hb20-vision-2021-01.jpg"),
     brand: "Hyundai",
     model: "HB20 Vision 1.0",
@@ -780,7 +780,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "strada-adventure-2015-verde",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("strada-adventure-2015-verde-01.jpg"),
     brand: "Fiat",
     model: "Strada CD Adventure 1.8",
