@@ -91,7 +91,7 @@ const allVehicles: Vehicle[] = [
   },
   {
     id: "fiat-mobi-trekking-2021",
-    status: "active",
+    status: "sold",
     image: getVehicleImage("fiat-mobi-trekking-2021-01.jpg"),
     brand: "Fiat",
     model: "Mobi Trekking 1.0",
