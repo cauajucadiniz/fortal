@@ -467,7 +467,7 @@ const allVehicles: Vehicle[] = [
     brand: "Mitsubishi",
     model: "ASX 2.0 Flex Aut.",
     year: "2015",
-    price: "R$ 75.900,00",
+    price: "R$ 71.900,00",
     km: "130.000",
     transmission: "Automático",
     engine: "2.0 Flex",
